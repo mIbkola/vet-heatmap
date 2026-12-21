@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "sources": [
     "curated",
     "fsvps",
     "fsvps"
   ],
-  "total_outbreaks": 265,
+  "total_outbreaks": 275,
   "outbreaks": [
     {
       "id": 1,
@@ -2824,182 +2824,6 @@
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
-      "region": "Красноярский край",
-      "region_geo": "Krasnoyarsk",
-      "date": "2026-12-02",
-      "species": "Wildlife",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
-      "notes": "Бешенство животных — Красноярский край"
-    },
-    {
-      "id": 182,
-      "disease_key": "rabies",
-      "disease": "Бешенство",
-      "disease_group": "Wildlife",
-      "region": "Тамбовская область",
-      "region_geo": "Tambov",
-      "date": "2026-12-02",
-      "species": "Wildlife",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
-      "notes": "Бешенство животных — Тамбовская область | Бешенство животных — Тамбовская область"
-    },
-    {
-      "id": 183,
-      "disease_key": "rabies",
-      "disease": "Бешенство",
-      "disease_group": "Wildlife",
-      "region": "Саратовская область",
-      "region_geo": "Saratov",
-      "date": "2026-12-02",
-      "species": "Wildlife",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
-      "notes": "Бешенство животных — Саратовская область"
-    },
-    {
-      "id": 184,
-      "disease_key": "leukosis",
-      "disease": "Лейкоз КРС",
-      "disease_group": "Ruminant",
-      "region": "Иркутская область",
-      "region_geo": "Irkutsk",
-      "date": "2026-12-02",
-      "species": "Cattle",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
-      "notes": "Лейкоз КРС — Иркутская область"
-    },
-    {
-      "id": 185,
-      "disease_key": "leukosis",
-      "disease": "Лейкоз КРС",
-      "disease_group": "Ruminant",
-      "region": "Тюменская область",
-      "region_geo": "Tyumen'",
-      "date": "2026-12-02",
-      "species": "Cattle",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
-      "notes": "Лейкоз КРС — Тюменская область | Лейкоз КРС — Тюменская область"
-    },
-    {
-      "id": 186,
-      "disease_key": "leukosis",
-      "disease": "Лейкоз КРС",
-      "disease_group": "Ruminant",
-      "region": "Алтайский край",
-      "region_geo": "Altay",
-      "date": "2026-12-02",
-      "species": "Cattle",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Resolved",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
-      "notes": "Лейкоз КРС — Алтайский край"
-    },
-    {
-      "id": 187,
-      "disease_key": "leukosis",
-      "disease": "Лейкоз КРС",
-      "disease_group": "Ruminant",
-      "region": "Калужская область",
-      "region_geo": "Kaluga",
-      "date": "2026-12-02",
-      "species": "Cattle",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Resolved",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
-      "notes": "Лейкоз КРС — Калужская область"
-    },
-    {
-      "id": 188,
-      "disease_key": "leukosis",
-      "disease": "Лейкоз КРС",
-      "disease_group": "Ruminant",
-      "region": "Самарская область",
-      "region_geo": "Samara",
-      "date": "2026-12-02",
-      "species": "Cattle",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
-      "notes": "Лейкоз КРС — Самарская область"
-    },
-    {
-      "id": 189,
-      "disease_key": "lepto",
-      "disease": "Лептоспироз",
-      "disease_group": "Multi-species",
-      "region": "Свердловская область",
-      "region_geo": "Sverdlovsk",
-      "date": "2026-12-02",
-      "species": "Cattle",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Resolved",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
-      "notes": "Лептоспироз КРС — Свердловская область"
-    },
-    {
-      "id": 190,
-      "disease_key": "rabies",
-      "disease": "Бешенство",
-      "disease_group": "Wildlife",
-      "region": "Пензенская область",
-      "region_geo": "Penza",
-      "date": "2026-12-02",
-      "species": "Wildlife",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/02.12.2026г.pdf",
-      "notes": "Бешенство — Пензенская область"
-    },
-    {
-      "id": 191,
-      "disease_key": "brucellosis",
-      "disease": "Бруцеллёз",
-      "disease_group": "Ruminant",
-      "region": "Волгоградская область",
-      "region_geo": "Volgograd",
-      "date": "2026-12-03",
-      "species": "Cattle",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/27.11-03.12.2026.pdf",
-      "notes": "Бруцеллёз — Волгоградская область"
-    },
-    {
-      "id": 192,
-      "disease_key": "rabies",
-      "disease": "Бешенство",
-      "disease_group": "Wildlife",
       "region": "Тамбовская область",
       "region_geo": "Tambov",
       "date": "2026-12-04",
@@ -3012,7 +2836,7 @@
       "notes": "Бешенство животных — Тамбовская область | Бешенство животных — Тамбовская область"
     },
     {
-      "id": 193,
+      "id": 182,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3028,7 +2852,7 @@
       "notes": "Бешенство животных — Алтайский край"
     },
     {
-      "id": 194,
+      "id": 183,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3044,7 +2868,7 @@
       "notes": "Бешенство животных — Самарская область"
     },
     {
-      "id": 195,
+      "id": 184,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3060,7 +2884,7 @@
       "notes": "Лейкоз КРС — Воронежская область"
     },
     {
-      "id": 196,
+      "id": 185,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3076,7 +2900,7 @@
       "notes": "Лейкоз КРС — Московская область"
     },
     {
-      "id": 197,
+      "id": 186,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3092,7 +2916,7 @@
       "notes": "Лейкоз КРС — Свердловская область"
     },
     {
-      "id": 198,
+      "id": 187,
       "disease_key": "avian_salmonellosis",
       "disease": "Сальмонеллёз птицы",
       "disease_group": "Avian",
@@ -3108,7 +2932,7 @@
       "notes": "Сальмонеллёз — Свердловская область"
     },
     {
-      "id": 199,
+      "id": 188,
       "disease_key": "trichinellosis",
       "disease": "Трихинеллёз",
       "disease_group": "Wildlife",
@@ -3124,7 +2948,7 @@
       "notes": "Трихинеллёз — Ярославская область"
     },
     {
-      "id": 200,
+      "id": 189,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3140,7 +2964,7 @@
       "notes": "Бешенство — Амурская область"
     },
     {
-      "id": 201,
+      "id": 190,
       "disease_key": "lepto",
       "disease": "Лептоспироз",
       "disease_group": "Multi-species",
@@ -3153,10 +2977,10 @@
       "status": "Ongoing",
       "source": "fsvps",
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/04.12.2026г.pdf",
-      "notes": "Лептоспироз КРС — Свердловская область | Лептоспироз КРС — Свердловская область | Лептоспироз КРС — Свердловская область"
+      "notes": "Лептоспироз КРС — Свердловская область"
     },
     {
-      "id": 202,
+      "id": 191,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3172,7 +2996,7 @@
       "notes": "Бешенство животных — Омская область"
     },
     {
-      "id": 203,
+      "id": 192,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3188,7 +3012,7 @@
       "notes": "Бешенство животных — Смоленская область"
     },
     {
-      "id": 204,
+      "id": 193,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3204,7 +3028,7 @@
       "notes": "Бешенство животных — Челябинская область"
     },
     {
-      "id": 205,
+      "id": 194,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3220,7 +3044,7 @@
       "notes": "Бешенство животных — Московская область"
     },
     {
-      "id": 206,
+      "id": 195,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -3236,7 +3060,7 @@
       "notes": "бруцеллёз — Владимирская область | бруцеллез — Владимирская область"
     },
     {
-      "id": 207,
+      "id": 196,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -3252,7 +3076,7 @@
       "notes": "бруцеллёз — Самарская область | бруцеллёз — Самарская область"
     },
     {
-      "id": 208,
+      "id": 197,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -3268,7 +3092,7 @@
       "notes": "Бруцеллёз — Оренбургская область | Бруцеллёз — Оренбургская область"
     },
     {
-      "id": 209,
+      "id": 198,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3284,7 +3108,7 @@
       "notes": "Лейкоз КРС — Омская область"
     },
     {
-      "id": 210,
+      "id": 199,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3297,10 +3121,10 @@
       "status": "Ongoing",
       "source": "fsvps",
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/07.12.2026г.pdf",
-      "notes": "Лейкоз КРС — Тюменская область | Лейкоз КРС — Тюменская область | Лейкоз КРС — Тюменская область"
+      "notes": "Лейкоз КРС — Тюменская область | Лейкоз КРС — Тюменская область"
     },
     {
-      "id": 211,
+      "id": 200,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -3316,7 +3140,7 @@
       "notes": "бруцеллез — Краснодарский край"
     },
     {
-      "id": 212,
+      "id": 201,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3332,7 +3156,7 @@
       "notes": "Бешенство животных — Воронежская область | Бешенство — Воронежская область"
     },
     {
-      "id": 213,
+      "id": 202,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3345,10 +3169,10 @@
       "status": "Ongoing",
       "source": "fsvps",
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
-      "notes": "Бешенство животных — Нижегородская область | Бешенство животных — Нижегородская область"
+      "notes": "Бешенство животных — Нижегородская область"
     },
     {
-      "id": 214,
+      "id": 203,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3361,10 +3185,10 @@
       "status": "Ongoing",
       "source": "fsvps",
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
-      "notes": "Бешенство животных — Пермский край | Бешенство животных — Пермский край | Бешенство животных — Пермский край | Бешенство животных — Пермский край"
+      "notes": "Бешенство животных — Пермский край | Бешенство животных — Пермский край | Бешенство животных — Пермский край"
     },
     {
-      "id": 215,
+      "id": 204,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3380,7 +3204,7 @@
       "notes": "Бешенство животных — Саратовская область"
     },
     {
-      "id": 216,
+      "id": 205,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3396,7 +3220,7 @@
       "notes": "Бешенство животных — Тюменская область | Бешенство животных — Тюменская область"
     },
     {
-      "id": 217,
+      "id": 206,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3412,7 +3236,7 @@
       "notes": "Бешенство животных — Курская область"
     },
     {
-      "id": 218,
+      "id": 207,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -3428,7 +3252,7 @@
       "notes": "Бруцеллёз — Алтайский край | Бруцеллёз — Алтайский край"
     },
     {
-      "id": 219,
+      "id": 208,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -3441,10 +3265,10 @@
       "status": "Ongoing",
       "source": "fsvps",
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
-      "notes": "Бруцеллёз — Брянская область | бруцеллёз — Брянская область | Бруцеллёз — Брянская область | Бруцеллёз — Брянская область"
+      "notes": "Бруцеллёз — Брянская область | бруцеллёз — Брянская область | Бруцеллёз — Брянская область"
     },
     {
-      "id": 220,
+      "id": 209,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3460,7 +3284,7 @@
       "notes": "Лейкоз КРС — Краснодарский край"
     },
     {
-      "id": 221,
+      "id": 210,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3476,7 +3300,7 @@
       "notes": "Лейкоз КРС — Алтайский край | Лейкоз КРС — Алтайский край"
     },
     {
-      "id": 222,
+      "id": 211,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3492,7 +3316,7 @@
       "notes": "Лейкоз КРС — Иркутская область"
     },
     {
-      "id": 223,
+      "id": 212,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3505,10 +3329,10 @@
       "status": "Ongoing",
       "source": "fsvps",
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/09.12.2026г.pdf",
-      "notes": "Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область"
+      "notes": "Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область"
     },
     {
-      "id": 224,
+      "id": 213,
       "disease_key": "other",
       "disease": "Прочее",
       "disease_group": "Multi-species",
@@ -3524,7 +3348,7 @@
       "notes": "иал — Хабаровский край"
     },
     {
-      "id": 225,
+      "id": 214,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3540,7 +3364,7 @@
       "notes": "Бешенство — Белгородская область | Бешенство животных — Белгородская область"
     },
     {
-      "id": 226,
+      "id": 215,
       "disease_key": "lepto",
       "disease": "Лептоспироз",
       "disease_group": "Multi-species",
@@ -3556,7 +3380,7 @@
       "notes": "Лептоспироз КРС — Краснодарский край"
     },
     {
-      "id": 227,
+      "id": 216,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3572,7 +3396,7 @@
       "notes": "Бешенство животных — Ненецкий автономный округ"
     },
     {
-      "id": 228,
+      "id": 217,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3588,7 +3412,7 @@
       "notes": "Бешенство животных — Нижегородская область | Бешенство животных — Нижегородская область"
     },
     {
-      "id": 229,
+      "id": 218,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3604,7 +3428,7 @@
       "notes": "Бешенство животных — Самарская область | Бешенство животных — Самарская область"
     },
     {
-      "id": 230,
+      "id": 219,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3620,7 +3444,7 @@
       "notes": "Лейкоз КРС — Алтайский край"
     },
     {
-      "id": 231,
+      "id": 220,
       "disease_key": "trichinellosis",
       "disease": "Трихинеллёз",
       "disease_group": "Wildlife",
@@ -3636,7 +3460,7 @@
       "notes": "Трихинеллёз — Алтайский край"
     },
     {
-      "id": 232,
+      "id": 221,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3652,7 +3476,7 @@
       "notes": "Лейкоз КРС — Рязанская область"
     },
     {
-      "id": 233,
+      "id": 222,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -3668,7 +3492,7 @@
       "notes": "Бруцеллёз — Самарская область"
     },
     {
-      "id": 234,
+      "id": 223,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -3684,7 +3508,7 @@
       "notes": "Бруцеллёз — Брянская область"
     },
     {
-      "id": 235,
+      "id": 224,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3700,7 +3524,7 @@
       "notes": "Лейкоз КРС — Краснодарский край"
     },
     {
-      "id": 236,
+      "id": 225,
       "disease_key": "avian_salmonellosis",
       "disease": "Сальмонеллёз птицы",
       "disease_group": "Avian",
@@ -3716,7 +3540,7 @@
       "notes": "Сальмонеллёз — Свердловская область"
     },
     {
-      "id": 237,
+      "id": 226,
       "disease_key": "trichinellosis",
       "disease": "Трихинеллёз",
       "disease_group": "Wildlife",
@@ -3732,7 +3556,7 @@
       "notes": "Трихинеллёз — Ярославская область"
     },
     {
-      "id": 238,
+      "id": 227,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3748,7 +3572,7 @@
       "notes": "Бешенство животных — Оренбургская область | Бешенство животных — Оренбургская область"
     },
     {
-      "id": 239,
+      "id": 228,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3764,7 +3588,7 @@
       "notes": "Бешенство животных — Алтайский край | Бешенство животных — Алтайский край | Бешенство — Алтайский край"
     },
     {
-      "id": 240,
+      "id": 229,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3780,7 +3604,7 @@
       "notes": "Бешенство животных — Тамбовская область | Бешенство животных — Тамбовская область | Бешенство животных — Тамбовская область"
     },
     {
-      "id": 241,
+      "id": 230,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3796,7 +3620,7 @@
       "notes": "Бешенство животных — Смоленская область"
     },
     {
-      "id": 242,
+      "id": 231,
       "disease_key": "other",
       "disease": "Прочее",
       "disease_group": "Multi-species",
@@ -3812,7 +3636,7 @@
       "notes": "иал — Рязанская область"
     },
     {
-      "id": 243,
+      "id": 232,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -3828,7 +3652,7 @@
       "notes": "Бруцеллёз — Волгоградская область"
     },
     {
-      "id": 244,
+      "id": 233,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3844,7 +3668,7 @@
       "notes": "Лейкоз КРС — Калужская область"
     },
     {
-      "id": 245,
+      "id": 234,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3860,7 +3684,7 @@
       "notes": "Лейкоз КРС — Курская область"
     },
     {
-      "id": 246,
+      "id": 235,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3876,7 +3700,7 @@
       "notes": "Лейкоз КРС — Омская область"
     },
     {
-      "id": 247,
+      "id": 236,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -3892,7 +3716,7 @@
       "notes": "Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область"
     },
     {
-      "id": 248,
+      "id": 237,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3908,7 +3732,7 @@
       "notes": "Бешенство животных — Воронежская область | Бешенство — Воронежская область"
     },
     {
-      "id": 249,
+      "id": 238,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3924,7 +3748,7 @@
       "notes": "Бешенство животных — Пермский край | Бешенство животных — Пермский край"
     },
     {
-      "id": 250,
+      "id": 239,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3940,7 +3764,7 @@
       "notes": "Бешенство животных — Курская область | Бешенство животных — Курская область"
     },
     {
-      "id": 251,
+      "id": 240,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3956,7 +3780,7 @@
       "notes": "Бешенство животных — Саратовская область | Бешенство животных — Саратовская область"
     },
     {
-      "id": 252,
+      "id": 241,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3972,7 +3796,7 @@
       "notes": "Бешенство животных — Астраханская область | Бешенство — Астраханская область | Бешенство животных — Астраханская область"
     },
     {
-      "id": 253,
+      "id": 242,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -3988,7 +3812,7 @@
       "notes": "Бешенство животных — Белгородская область | Бешенство животных — Белгородская область | Бешенство животных — Белгородская область"
     },
     {
-      "id": 254,
+      "id": 243,
       "disease_key": "rabies",
       "disease": "Бешенство",
       "disease_group": "Wildlife",
@@ -4004,7 +3828,7 @@
       "notes": "Бешенство животных — Омская область"
     },
     {
-      "id": 255,
+      "id": 244,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -4020,7 +3844,7 @@
       "notes": "Лейкоз КРС — Иркутская область | Лейкоз КРС — Иркутская область"
     },
     {
-      "id": 256,
+      "id": 245,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -4036,7 +3860,7 @@
       "notes": "Лейкоз КРС — Тюменская область | Лейкоз КРС — Тюменская область | Лейкоз КРС — Тюменская область | Лейкоз КРС — Тюменская область"
     },
     {
-      "id": 257,
+      "id": 246,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -4052,7 +3876,7 @@
       "notes": "Лейкоз КРС — Забайкальский край"
     },
     {
-      "id": 258,
+      "id": 247,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -4068,39 +3892,7 @@
       "notes": "Бруцеллез — Астраханская область | Бруцеллёз — Астраханская область"
     },
     {
-      "id": 259,
-      "disease_key": "rabies",
-      "disease": "Бешенство",
-      "disease_group": "Wildlife",
-      "region": "Тамбовская область",
-      "region_geo": "Tambov",
-      "date": "2026-12-17",
-      "species": "Wildlife",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/11.12-17.12.2026.pdf",
-      "notes": "Бешенство животных — Тамбовская область"
-    },
-    {
-      "id": 260,
-      "disease_key": "rabies",
-      "disease": "Бешенство",
-      "disease_group": "Wildlife",
-      "region": "Белгородская область",
-      "region_geo": "Belgorod",
-      "date": "2026-12-17",
-      "species": "Wildlife",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Ongoing",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/11.12-17.12.2026.pdf",
-      "notes": "Бешенство животных — Белгородская область"
-    },
-    {
-      "id": 261,
+      "id": 248,
       "disease_key": "brucellosis",
       "disease": "Бруцеллёз",
       "disease_group": "Ruminant",
@@ -4116,23 +3908,7 @@
       "notes": "Бруцеллёз — Астраханская область"
     },
     {
-      "id": 262,
-      "disease_key": "brucellosis",
-      "disease": "Бруцеллёз",
-      "disease_group": "Ruminant",
-      "region": "Волгоградская область",
-      "region_geo": "Volgograd",
-      "date": "2026-12-17",
-      "species": "Cattle",
-      "cases": 0,
-      "deaths": 0,
-      "status": "Resolved",
-      "source": "fsvps",
-      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/11.12-17.12.2026.pdf",
-      "notes": "Бруцеллёз — Волгоградская область"
-    },
-    {
-      "id": 263,
+      "id": 249,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -4148,7 +3924,7 @@
       "notes": "Лейкоз КРС — Иркутская область"
     },
     {
-      "id": 264,
+      "id": 250,
       "disease_key": "leukosis",
       "disease": "Лейкоз КРС",
       "disease_group": "Ruminant",
@@ -4164,7 +3940,7 @@
       "notes": "Лейкоз КРС — Калужская область"
     },
     {
-      "id": 265,
+      "id": 251,
       "disease_key": "trichinellosis",
       "disease": "Трихинеллёз",
       "disease_group": "Wildlife",
@@ -4178,6 +3954,390 @@
       "source": "fsvps",
       "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/11.12-17.12.2026.pdf",
       "notes": "Трихинеллёз — Алтайский край"
+    },
+    {
+      "id": 252,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Пермский край",
+      "region_geo": "Perm'",
+      "date": "2026-12-18",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/18.12.2026г.pdf",
+      "notes": "Бешенство животных — Пермский край"
+    },
+    {
+      "id": 253,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Белгородская область",
+      "region_geo": "Belgorod",
+      "date": "2026-12-18",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/18.12.2026г.pdf",
+      "notes": "Бешенство животных — Белгородская область | Бешенство животных — Белгородская область | Бешенство животных — Белгородская область"
+    },
+    {
+      "id": 254,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Смоленская область",
+      "region_geo": "Smolensk",
+      "date": "2026-12-18",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/18.12.2026г.pdf",
+      "notes": "Бешенство животных — Смоленская область"
+    },
+    {
+      "id": 255,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Кировская область",
+      "region_geo": "Kirov",
+      "date": "2026-12-18",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/18.12.2026г.pdf",
+      "notes": "Бешенство животных — Кировская область"
+    },
+    {
+      "id": 256,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Астраханская область",
+      "region_geo": "Astrakhan'",
+      "date": "2026-12-18",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/18.12.2026г.pdf",
+      "notes": "Бешенство животных — Астраханская область | Бешенство — Астраханская область"
+    },
+    {
+      "id": 257,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Воронежская область",
+      "region_geo": "Voronezh",
+      "date": "2026-12-18",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/18.12.2026г.pdf",
+      "notes": "Бешенство животных — Воронежская область"
+    },
+    {
+      "id": 258,
+      "disease_key": "leukosis",
+      "disease": "Лейкоз КРС",
+      "disease_group": "Ruminant",
+      "region": "Брянская область",
+      "region_geo": "Bryansk",
+      "date": "2026-12-18",
+      "species": "Cattle",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Resolved",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/18.12.2026г.pdf",
+      "notes": "Лейкоз КРС — Брянская область"
+    },
+    {
+      "id": 259,
+      "disease_key": "leukosis",
+      "disease": "Лейкоз КРС",
+      "disease_group": "Ruminant",
+      "region": "Нижегородская область",
+      "region_geo": "Nizhegorod",
+      "date": "2026-12-18",
+      "species": "Cattle",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Resolved",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/18.12.2026г.pdf",
+      "notes": "Лейкоз КРС — Нижегородская область"
+    },
+    {
+      "id": 260,
+      "disease_key": "lepto",
+      "disease": "Лептоспироз",
+      "disease_group": "Multi-species",
+      "region": "Свердловская область",
+      "region_geo": "Sverdlovsk",
+      "date": "2026-12-18",
+      "species": "Other",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/18.12.2026г.pdf",
+      "notes": "Лептоспироз — Свердловская область | лептоспироз — Свердловская область | лептоспироз — Свердловская область"
+    },
+    {
+      "id": 261,
+      "disease_key": "lepto",
+      "disease": "Лептоспироз",
+      "disease_group": "Multi-species",
+      "region": "Самарская область",
+      "region_geo": "Samara",
+      "date": "2026-12-18",
+      "species": "Other",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Resolved",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/18.12.2026г.pdf",
+      "notes": "Лептоспироз — Самарская область"
+    },
+    {
+      "id": 262,
+      "disease_key": "trichinellosis",
+      "disease": "Трихинеллёз",
+      "disease_group": "Wildlife",
+      "region": "Иркутская область",
+      "region_geo": "Irkutsk",
+      "date": "2026-12-18",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/18.12.2026г.pdf",
+      "notes": "Трихинеллез — Иркутская область"
+    },
+    {
+      "id": 263,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Московская область",
+      "region_geo": "Moskovskaya",
+      "date": "2026-12-21",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/21.12.2026г.pdf",
+      "notes": "Бешенство животных — Московская область | Бешенство животных — Московская область"
+    },
+    {
+      "id": 264,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Ростовская область",
+      "region_geo": "Rostov",
+      "date": "2026-12-21",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/21.12.2026г.pdf",
+      "notes": "Бешенство животных — Ростовская область"
+    },
+    {
+      "id": 265,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Рязанская область",
+      "region_geo": "Ryazan'",
+      "date": "2026-12-21",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/21.12.2026г.pdf",
+      "notes": "Бешенство животных — Рязанская область"
+    },
+    {
+      "id": 266,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Тамбовская область",
+      "region_geo": "Tambov",
+      "date": "2026-12-21",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/21.12.2026г.pdf",
+      "notes": "Бешенство животных — Тамбовская область | Бешенство — Тамбовская область | Бешенство животных — Тамбовская область"
+    },
+    {
+      "id": 267,
+      "disease_key": "rabies",
+      "disease": "Бешенство",
+      "disease_group": "Wildlife",
+      "region": "Самарская область",
+      "region_geo": "Samara",
+      "date": "2026-12-21",
+      "species": "Wildlife",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/21.12.2026г.pdf",
+      "notes": "Бешенство животных — Самарская область | Бешенство животных — Самарская область"
+    },
+    {
+      "id": 268,
+      "disease_key": "leukosis",
+      "disease": "Лейкоз КРС",
+      "disease_group": "Ruminant",
+      "region": "Алтайский край",
+      "region_geo": "Altay",
+      "date": "2026-12-21",
+      "species": "Cattle",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/21.12.2026г.pdf",
+      "notes": "Лейкоз КРС — Алтайский край | Лейкоз КРС — Алтайский край"
+    },
+    {
+      "id": 269,
+      "disease_key": "leukosis",
+      "disease": "Лейкоз КРС",
+      "disease_group": "Ruminant",
+      "region": "Рязанская область",
+      "region_geo": "Ryazan'",
+      "date": "2026-12-21",
+      "species": "Cattle",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Resolved",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/21.12.2026г.pdf",
+      "notes": "Лейкоз КРС — Рязанская область"
+    },
+    {
+      "id": 270,
+      "disease_key": "leukosis",
+      "disease": "Лейкоз КРС",
+      "disease_group": "Ruminant",
+      "region": "Самарская область",
+      "region_geo": "Samara",
+      "date": "2026-12-21",
+      "species": "Cattle",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Resolved",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/21.12.2026г.pdf",
+      "notes": "Лейкоз КРС — Самарская область | Лейкоз КРС — Самарская область"
+    },
+    {
+      "id": 271,
+      "disease_key": "leukosis",
+      "disease": "Лейкоз КРС",
+      "disease_group": "Ruminant",
+      "region": "Тюменская область",
+      "region_geo": "Tyumen'",
+      "date": "2026-12-21",
+      "species": "Cattle",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Resolved",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/21.12.2026г.pdf",
+      "notes": "Лейкоз КРС — Тюменская область | Лейкоз КРС — Тюменская область"
+    },
+    {
+      "id": 272,
+      "disease_key": "brucellosis",
+      "disease": "Бруцеллёз",
+      "disease_group": "Ruminant",
+      "region": "Волгоградская область",
+      "region_geo": "Volgograd",
+      "date": "2026-12-21",
+      "species": "Other",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/21.12.2026г.pdf",
+      "notes": "Бруцеллез — Волгоградская область | Бруцеллез — Волгоградская область | Бруцеллёз — Волгоградская область"
+    },
+    {
+      "id": 273,
+      "disease_key": "brucellosis",
+      "disease": "Бруцеллёз",
+      "disease_group": "Ruminant",
+      "region": "Самарская область",
+      "region_geo": "Samara",
+      "date": "2026-12-21",
+      "species": "Other",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/21.12.2026г.pdf",
+      "notes": "бруцеллез — Самарская область"
+    },
+    {
+      "id": 274,
+      "disease_key": "brucellosis",
+      "disease": "Бруцеллёз",
+      "disease_group": "Ruminant",
+      "region": "Владимирская область",
+      "region_geo": "Vladimir",
+      "date": "2026-12-21",
+      "species": "Other",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Ongoing",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/21.12.2026г.pdf",
+      "notes": "бруцеллез — Владимирская область"
+    },
+    {
+      "id": 275,
+      "disease_key": "brucellosis",
+      "disease": "Бруцеллёз",
+      "disease_group": "Ruminant",
+      "region": "Ставропольский край",
+      "region_geo": "Stavropol'",
+      "date": "2026-12-21",
+      "species": "Other",
+      "cases": 0,
+      "deaths": 0,
+      "status": "Resolved",
+      "source": "fsvps",
+      "source_url": "https://fsvps.gov.ru/wp-content/uploads/2026/12/21.12.2026г.pdf",
+      "notes": "бруцеллез — Ставропольский край"
     }
   ]
 }
